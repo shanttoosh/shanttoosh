@@ -1,14 +1,14 @@
 {
  "user": "shanttoosh",
  "from": "2025-12-07",
- "to": "2026-12-06",
- "total": 138,
- "activeDays": 40,
+ "to": "2026-12-07",
+ "total": 257,
+ "activeDays": 41,
  "longestStreak": 5,
- "currentStreak": 1,
+ "currentStreak": 2,
  "bestDay": {
-  "date": "2026-12-06",
-  "count": 40
+  "date": "2026-12-07",
+  "count": 84
  },
  "days": [
   {
@@ -76,7 +76,7 @@
   },
   {
    "date": "2025-12-16",
-   "level": 4,
+   "level": 3,
    "week": 1,
    "weekday": 2,
    "count": 7
@@ -370,7 +370,7 @@
   },
   {
    "date": "2026-01-27",
-   "level": 2,
+   "level": 1,
    "week": 7,
    "weekday": 2,
    "count": 3
@@ -391,7 +391,7 @@
   },
   {
    "date": "2026-01-30",
-   "level": 2,
+   "level": 1,
    "week": 7,
    "weekday": 5,
    "count": 3
@@ -433,7 +433,7 @@
   },
   {
    "date": "2026-02-05",
-   "level": 2,
+   "level": 1,
    "week": 8,
    "weekday": 4,
    "count": 3
@@ -678,7 +678,7 @@
   },
   {
    "date": "2026-03-12",
-   "level": 2,
+   "level": 1,
    "week": 13,
    "weekday": 4,
    "count": 3
@@ -818,14 +818,14 @@
   },
   {
    "date": "2026-04-01",
-   "level": 3,
+   "level": 2,
    "week": 16,
    "weekday": 3,
    "count": 5
   },
   {
    "date": "2026-04-02",
-   "level": 3,
+   "level": 2,
    "week": 16,
    "weekday": 4,
    "count": 5
@@ -853,7 +853,7 @@
   },
   {
    "date": "2026-04-06",
-   "level": 4,
+   "level": 3,
    "week": 17,
    "weekday": 1,
    "count": 8
@@ -916,7 +916,7 @@
   },
   {
    "date": "2026-04-15",
-   "level": 3,
+   "level": 2,
    "week": 18,
    "weekday": 3,
    "count": 6
@@ -2564,7 +2564,14 @@
    "level": 4,
    "week": 52,
    "weekday": 0,
-   "count": 40
+   "count": 75
+  },
+  {
+   "date": "2026-12-07",
+   "level": 4,
+   "week": 52,
+   "weekday": 1,
+   "count": 84
   }
  ]
 }
