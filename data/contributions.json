@@ -1,11 +1,11 @@
 {
  "user": "shanttoosh",
  "from": "2025-12-21",
- "to": "2026-12-24",
+ "to": "2026-12-25",
  "total": 427,
  "activeDays": 46,
  "longestStreak": 5,
- "currentStreak": 5,
+ "currentStreak": 0,
  "bestDay": {
   "date": "2026-12-07",
   "count": 84
@@ -2592,6 +2592,13 @@
    "level": 0,
    "week": 52,
    "weekday": 4,
+   "count": 0
+  },
+  {
+   "date": "2026-12-25",
+   "level": 0,
+   "week": 52,
+   "weekday": 5,
    "count": 0
   }
  ]
